@@ -88,17 +88,16 @@ final class HUDSender {
         var cells = Array(repeating: white, count: 14)
         var links = Array(repeating: home, count: 14)
         var pulse: [Int] = []   // 1-based cells that flash
-        for i in 0..<6 {
-            let day = cal.date(byAdding: .day, value: i + 1, to: start)!
-            if cal.component(.weekday, from: day) == 2 { continue }   // Monday: no ferry, white
+        for (i, day) in OutlookDay.next(from: start, departures: state.departures).enumerated() {
+            if day.isMonday { continue }   // no ferry, white
             // Both directions run in peak season: show Vung Tau → Con Dao.
-            let deps = state.departures.filter { cal.isDate($0.depart, inSameDayAs: day) }
+            let deps = day.departures
             guard let dep = deps.first(where: { $0.leg == "VT_TO_CD" }) ?? deps.first else {
                 cells[i] = black   // beyond the forecast
                 continue
             }
             cells[i] = dep.rating == "NO_DATA" ? black : hex(score: dep.score)
-            links[i] = "\(app)://day/\(HUDCalendar.dayString(day))"
+            links[i] = "\(app)://day/\(HUDCalendar.dayString(day.date))"
             // Vung Tau → Con Dao days flash, Con Dao → Vung Tau stay still.
             // Not in peak season, when both run daily and every key would flash.
             let outboundOnly = deps.allSatisfy { $0.leg == "VT_TO_CD" }

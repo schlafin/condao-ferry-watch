@@ -27,6 +27,17 @@ key:    `    1    2    3    4    5  |  6 ... Backspace
   would, which says nothing).
 - **Cells 7-14 are white.** Today isn't shown: Michael books at the last minute, and the app shows today.
 
+## The app's own views
+
+- **Menu bar panel = the HUD's six days** (Michael, 2026-11-29): tomorrow to tomorrow + 5, one column per key 1-6,
+  moving on at Vietnam midnight even without a new forecast. It shows only dates and colours, so it must match the
+  keyboard. Both take their days from `OutlookDay.next` (`Outlook.swift`); don't work them out separately.
+  It keeps two rows by direction (both, in the peak timetable) and the app's gradient, and nothing flashes.
+  A day without a departure has no direction, so its number sits between the rows: Monday white (black in light
+  mode), a day beyond the forecast gray where the key is unlit.
+- **The main window still shows today**, until the first forecast run after departure. That's intended: every row
+  there is dated.
+
 ## Keys (hold Mouse, press what you see)
 
 | Key | Link |

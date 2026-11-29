@@ -109,10 +109,14 @@ generality or polish.
     - **Menu bar panel = calendar strip** (replaces the earlier
       weekday-chip idea): two rows, one per direction, with one column per
       day, so return dates sit between outbound dates and a trip reads at
-      a glance:
+      a glance. Since 2026-11-29 it mirrors the keyboard HUD's six days
+      from tomorrow (`Outlook.swift`, `docs/keyboard-hud.md`), with a day
+      without a departure between the rows; the main window keeps showing
+      today:
       ```
-      Vung Tau → Con Dao    20      22      24
-      Con Dao → Vung Tau        21      23
+      Vung Tau → Con Dao        1       3       5
+                           30
+      Con Dao → Vung Tau            2       4
       ```
       Day numbers are drawn in their worst-point gradient color as plain
       text (designed for dark mode). Clicking anywhere opens the main
