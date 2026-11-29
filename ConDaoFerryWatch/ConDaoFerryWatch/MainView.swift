@@ -7,6 +7,7 @@
 //  carry the meaning. Colors are tuned for dark mode for now.
 //
 
+import Combine
 import SwiftUI
 
 // MARK: - Main window
@@ -234,66 +235,88 @@ private struct PathDetail: View {
 
 // MARK: - Menu bar panel (only when "Show in menu bar" is on)
 
-/// A two-row calendar strip, one column per day, so return dates sit
-/// between outbound dates:
-///     Vung Tau → Con Dao    20      22      24
-///     Con Dao → Vung Tau        21      23
+/// The keyboard HUD as a calendar strip (docs/keyboard-hud.md): the same six
+/// days from tomorrow, one column per HUD key. One row per direction, so
+/// return dates sit between outbound dates:
+///     Vung Tau → Con Dao        1       3       5
+///                          30
+///     Con Dao → Vung Tau            2       4
 /// Click anywhere to open the main window; ✕ quits the app.
 struct MenuBarView: View {
     let store: FerryStore
     @Environment(\.dismiss) private var dismiss
-
-    private var days: [Date] {
-        let all = store.state?.departures.map { Format.ictCalendar.startOfDay(for: $0.depart) } ?? []
-        return Array(Set(all)).sorted()
-    }
+    // SwiftUI keeps this view alive, so it needs its own clock to move on at
+    // Vietnam midnight: every minute, and each time the panel opens.
+    @State private var now = Date.now
+    private static let minute = Timer.publish(every: 60, on: .main, in: .common).autoconnect()
 
     var body: some View {
-        Grid(alignment: .leading, horizontalSpacing: 14, verticalSpacing: 12) {
-            ForEach(Leg.all, id: \.self) { leg in
-                GridRow {
-                    Text(Leg.label(leg)).foregroundStyle(.secondary)
-                    ForEach(days, id: \.self) { day in
-                        if let dep = departure(leg, on: day) {
-                            Text(Format.dayNumber(dep.depart))
-                                .font(.title3.bold())
-                                .monospacedDigit()
-                                .foregroundStyle(Palette.color(for: dep))
-                                .frame(width: 26)
-                        } else {
-                            Color.clear.frame(width: 26, height: 1)
+        OutlookStrip(days: OutlookDay.next(from: now, departures: store.state?.departures ?? []))
+            .padding(.horizontal, 16)
+            .padding(.top, 22)
+            .padding(.bottom, 14)
+            .fixedSize()
+            .contentShape(Rectangle())
+            .onTapGesture {
+                dismiss()   // close the panel, then bring up the main window
+                AppDelegate.shared?.showMainWindow()
+            }
+            .overlay(alignment: .topTrailing) {
+                Button { NSApp.terminate(nil) } label: {
+                    Image(systemName: "xmark").font(.system(size: 9, weight: .bold))
+                }
+                .buttonStyle(.plain)
+                .foregroundStyle(.secondary)
+                .padding(8)
+                .help("Quit Con Dao Ferry Watch")
+            }
+            .onReceive(Self.minute) { _ in now = .now }
+            .onReceive(NotificationCenter.default.publisher(for: NSWindow.didBecomeKeyNotification)) { _ in
+                now = .now
+                Task { await store.refresh() }
+            }
+    }
+}
+
+/// A day without a departure has no direction, so its number sits between
+/// the rows: Monday white (no ferry), a day beyond the forecast gray.
+struct OutlookStrip: View {
+    let days: [OutlookDay]
+    private let rowHeight: CGFloat = 20
+
+    var body: some View {
+        HStack(spacing: 14) {
+            VStack(alignment: .leading, spacing: 12) {
+                ForEach(Leg.all, id: \.self) { leg in
+                    Text(Leg.label(leg)).foregroundStyle(.secondary).frame(height: rowHeight)
+                }
+            }
+            ForEach(days) { day in
+                if day.isMonday {
+                    number(day, .primary)   // white in dark mode
+                } else if day.departures.isEmpty {
+                    number(day, .gray)
+                } else {
+                    VStack(spacing: 12) {
+                        ForEach(Leg.all, id: \.self) { leg in
+                            if let dep = day.departures.first(where: { $0.leg == leg }) {
+                                number(day, Palette.color(for: dep))
+                            } else {
+                                Color.clear.frame(width: 26, height: rowHeight)
+                            }
                         }
                     }
                 }
             }
         }
-        .padding(.horizontal, 16)
-        .padding(.top, 22)
-        .padding(.bottom, 14)
-        .fixedSize()
-        .contentShape(Rectangle())
-        .onTapGesture {
-            dismiss()   // close the panel, then bring up the main window
-            AppDelegate.shared?.showMainWindow()
-        }
-        .overlay(alignment: .topTrailing) {
-            Button { NSApp.terminate(nil) } label: {
-                Image(systemName: "xmark").font(.system(size: 9, weight: .bold))
-            }
-            .buttonStyle(.plain)
-            .foregroundStyle(.secondary)
-            .padding(8)
-            .help("Quit Con Dao Ferry Watch")
-        }
-        .onReceive(NotificationCenter.default.publisher(for: NSWindow.didBecomeKeyNotification)) { _ in
-            Task { await store.refresh() }
-        }
     }
 
-    private func departure(_ leg: String, on day: Date) -> Departure? {
-        store.state?.departures.first {
-            $0.leg == leg && Format.ictCalendar.isDate($0.depart, inSameDayAs: day)
-        }
+    private func number(_ day: OutlookDay, _ color: Color) -> some View {
+        Text(Format.dayNumber(day.date))
+            .font(.title3.bold())
+            .monospacedDigit()
+            .foregroundStyle(color)
+            .frame(width: 26, height: rowHeight)
     }
 }
 
@@ -328,11 +351,6 @@ enum Palette {
 private enum Format {
     /// Everything is shown in Vietnam time, whatever zone the Mac is in.
     static let ict = TimeZone(identifier: "Asia/Ho_Chi_Minh")!
-    static let ictCalendar: Calendar = {
-        var c = Calendar(identifier: .gregorian)
-        c.timeZone = ict
-        return c
-    }()
 
     private static func formatter(_ pattern: String) -> DateFormatter {
         let f = DateFormatter()
