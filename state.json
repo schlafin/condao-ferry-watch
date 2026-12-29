@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:23:17+07:00",
+  "generated_at": "2026-12-30T05:37:39+07:00",
   "schedule_mode": "standard",
   "thresholds": {
     "green_max": 1.0,
@@ -12,7 +12,7 @@
       "leg": "CD_TO_VT",
       "label": "Con Dao → Vung Tau",
       "depart": "2026-12-30T13:00:00+07:00",
-      "score": 2.98,
+      "score": 3.0,
       "rating": "RED",
       "previous_rating": "RED",
       "worst_waypoint": 2,
@@ -29,7 +29,7 @@
             "swell": 0.724,
             "wind_waves": 0.784,
             "secondary_swell": 0.16,
-            "wind": 0.357
+            "wind": 0.366
           },
           "inputs": {
             "swell_m": 0.4,
@@ -37,7 +37,7 @@
             "swell_off_bow_deg": 52,
             "wind_wave_m": 1.12,
             "secondary_swell_m": 0.2,
-            "wind_kt": 17.9
+            "wind_kt": 18.3
           },
           "resonance_x": 1.3,
           "beam_x": 1.393
@@ -52,7 +52,7 @@
             "swell": 1.501,
             "wind_waves": 0.798,
             "secondary_swell": 0.256,
-            "wind": 0.34
+            "wind": 0.346
           },
           "inputs": {
             "swell_m": 0.78,
@@ -60,7 +60,7 @@
             "swell_off_bow_deg": 74,
             "wind_wave_m": 1.14,
             "secondary_swell_m": 0.32,
-            "wind_kt": 17.0
+            "wind_kt": 17.3
           },
           "resonance_x": 1.3,
           "beam_x": 1.48
@@ -70,12 +70,12 @@
           "lat": 9.2437,
           "lon": 106.7628,
           "eta": "14:00",
-          "score": 2.98,
+          "score": 3.0,
           "contributions": {
             "swell": 2.002,
             "wind_waves": 0.616,
             "secondary_swell": 0.08,
-            "wind": 0.282
+            "wind": 0.299
           },
           "inputs": {
             "swell_m": 1.06,
@@ -83,7 +83,7 @@
             "swell_off_bow_deg": 65,
             "wind_wave_m": 0.88,
             "secondary_swell_m": 0.1,
-            "wind_kt": 14.1
+            "wind_kt": 15.0
           },
           "resonance_x": 1.3,
           "beam_x": 1.452
@@ -93,12 +93,12 @@
           "lat": 9.5168,
           "lon": 106.8433,
           "eta": "15:00",
-          "score": 2.56,
+          "score": 2.63,
           "contributions": {
             "swell": 1.855,
             "wind_waves": 0.434,
             "secondary_swell": 0.08,
-            "wind": 0.194
+            "wind": 0.256
           },
           "inputs": {
             "swell_m": 0.98,
@@ -106,7 +106,7 @@
             "swell_off_bow_deg": 66,
             "wind_wave_m": 0.62,
             "secondary_swell_m": 0.1,
-            "wind_kt": 9.7
+            "wind_kt": 12.8
           },
           "resonance_x": 1.3,
           "beam_x": 1.456
@@ -116,12 +116,12 @@
           "lat": 9.7898,
           "lon": 106.9239,
           "eta": "15:00",
-          "score": 1.72,
+          "score": 1.8,
           "contributions": {
             "swell": 1.258,
             "wind_waves": 0.252,
             "secondary_swell": 0.048,
-            "wind": 0.158
+            "wind": 0.241
           },
           "inputs": {
             "swell_m": 0.86,
@@ -129,7 +129,7 @@
             "swell_off_bow_deg": 68,
             "wind_wave_m": 0.36,
             "secondary_swell_m": 0.06,
-            "wind_kt": 7.9
+            "wind_kt": 12.0
           },
           "resonance_x": 1.0,
           "beam_x": 1.463
@@ -139,12 +139,12 @@
           "lat": 10.0629,
           "lon": 107.0044,
           "eta": "16:00",
-          "score": 1.3,
+          "score": 1.37,
           "contributions": {
             "swell": 0.919,
             "wind_waves": 0.182,
             "secondary_swell": 0.016,
-            "wind": 0.18
+            "wind": 0.248
           },
           "inputs": {
             "swell_m": 0.62,
@@ -152,7 +152,7 @@
             "swell_off_bow_deg": 75,
             "wind_wave_m": 0.26,
             "secondary_swell_m": 0.02,
-            "wind_kt": 9.0
+            "wind_kt": 12.4
           },
           "resonance_x": 1.0,
           "beam_x": 1.483
@@ -162,12 +162,12 @@
           "lat": 10.2917,
           "lon": 107.0417,
           "eta": "17:00",
-          "score": 0.97,
+          "score": 0.99,
           "contributions": {
             "swell": 0.6,
             "wind_waves": 0.126,
             "secondary_swell": 0.064,
-            "wind": 0.178
+            "wind": 0.203
           },
           "inputs": {
             "swell_m": 0.4,
@@ -175,7 +175,7 @@
             "swell_off_bow_deg": 87,
             "wind_wave_m": 0.18,
             "secondary_swell_m": 0.08,
-            "wind_kt": 8.9
+            "wind_kt": 10.2
           },
           "resonance_x": 1.0,
           "beam_x": 1.499
@@ -187,7 +187,7 @@
       "leg": "VT_TO_CD",
       "label": "Vung Tau → Con Dao",
       "depart": "2026-12-31T07:30:00+07:00",
-      "score": 2.01,
+      "score": 2.0,
       "rating": "RED",
       "previous_rating": "RED",
       "worst_waypoint": 3,
@@ -199,12 +199,12 @@
           "lat": 10.2917,
           "lon": 107.0417,
           "eta": "08:00",
-          "score": 0.98,
+          "score": 0.99,
           "contributions": {
             "swell": 0.777,
             "wind_waves": 0.084,
             "secondary_swell": 0.016,
-            "wind": 0.107
+            "wind": 0.109
           },
           "inputs": {
             "swell_m": 0.52,
@@ -212,7 +212,7 @@
             "swell_off_bow_deg": 81,
             "wind_wave_m": 0.12,
             "secondary_swell_m": 0.02,
-            "wind_kt": 5.3
+            "wind_kt": 5.5
           },
           "resonance_x": 1.0,
           "beam_x": 1.493
@@ -245,12 +245,12 @@
           "lat": 9.7898,
           "lon": 106.9239,
           "eta": "09:00",
-          "score": 1.87,
+          "score": 1.86,
           "contributions": {
             "swell": 1.097,
             "wind_waves": 0.392,
             "secondary_swell": 0.112,
-            "wind": 0.271
+            "wind": 0.257
           },
           "inputs": {
             "swell_m": 0.74,
@@ -258,7 +258,7 @@
             "swell_off_bow_deg": 75,
             "wind_wave_m": 0.56,
             "secondary_swell_m": 0.14,
-            "wind_kt": 13.6
+            "wind_kt": 12.9
           },
           "resonance_x": 1.0,
           "beam_x": 1.482
@@ -268,12 +268,12 @@
           "lat": 9.5168,
           "lon": 106.8433,
           "eta": "09:00",
-          "score": 2.01,
+          "score": 2.0,
           "contributions": {
             "swell": 1.284,
             "wind_waves": 0.364,
             "secondary_swell": 0.096,
-            "wind": 0.266
+            "wind": 0.254
           },
           "inputs": {
             "swell_m": 0.88,
@@ -281,7 +281,7 @@
             "swell_off_bow_deg": 67,
             "wind_wave_m": 0.52,
             "secondary_swell_m": 0.12,
-            "wind_kt": 13.3
+            "wind_kt": 12.7
           },
           "resonance_x": 1.0,
           "beam_x": 1.459
@@ -291,12 +291,12 @@
           "lat": 9.2437,
           "lon": 106.7628,
           "eta": "10:00",
-          "score": 1.97,
+          "score": 1.96,
           "contributions": {
             "swell": 1.379,
             "wind_waves": 0.322,
             "secondary_swell": 0.0,
-            "wind": 0.269
+            "wind": 0.26
           },
           "inputs": {
             "swell_m": 0.96,
@@ -304,7 +304,7 @@
             "swell_off_bow_deg": 61,
             "wind_wave_m": 0.46,
             "secondary_swell_m": 0.0,
-            "wind_kt": 13.4
+            "wind_kt": 13.0
           },
           "resonance_x": 1.0,
           "beam_x": 1.436
@@ -314,12 +314,12 @@
           "lat": 8.9706,
           "lon": 106.6822,
           "eta": "10:00",
-          "score": 1.89,
+          "score": 1.9,
           "contributions": {
             "swell": 1.267,
             "wind_waves": 0.364,
             "secondary_swell": 0.0,
-            "wind": 0.255
+            "wind": 0.265
           },
           "inputs": {
             "swell_m": 0.9,
@@ -327,7 +327,7 @@
             "swell_off_bow_deg": 55,
             "wind_wave_m": 0.52,
             "secondary_swell_m": 0.0,
-            "wind_kt": 12.7
+            "wind_kt": 13.2
           },
           "resonance_x": 1.0,
           "beam_x": 1.408
@@ -337,12 +337,12 @@
           "lat": 8.7917,
           "lon": 106.625,
           "eta": "11:00",
-          "score": 1.51,
+          "score": 1.52,
           "contributions": {
             "swell": 0.811,
             "wind_waves": 0.364,
             "secondary_swell": 0.096,
-            "wind": 0.24
+            "wind": 0.251
           },
           "inputs": {
             "swell_m": 0.58,
@@ -350,7 +350,7 @@
             "swell_off_bow_deg": 53,
             "wind_wave_m": 0.52,
             "secondary_swell_m": 0.12,
-            "wind_kt": 12.0
+            "wind_kt": 12.5
           },
           "resonance_x": 1.0,
           "beam_x": 1.398
@@ -362,7 +362,7 @@
       "leg": "CD_TO_VT",
       "label": "Con Dao → Vung Tau",
       "depart": "2027-01-01T13:00:00+07:00",
-      "score": 1.75,
+      "score": 1.76,
       "rating": "RED",
       "previous_rating": "RED",
       "worst_waypoint": 2,
@@ -374,12 +374,12 @@
           "lat": 8.7917,
           "lon": 106.625,
           "eta": "13:00",
-          "score": 1.39,
+          "score": 1.38,
           "contributions": {
             "swell": 0.45,
             "wind_waves": 0.462,
             "secondary_swell": 0.176,
-            "wind": 0.3
+            "wind": 0.287
           },
           "inputs": {
             "swell_m": 0.3,
@@ -387,7 +387,7 @@
             "swell_off_bow_deg": 90,
             "wind_wave_m": 0.66,
             "secondary_swell_m": 0.22,
-            "wind_kt": 15.0
+            "wind_kt": 14.4
           },
           "resonance_x": 1.0,
           "beam_x": 1.5
@@ -402,7 +402,7 @@
             "swell": 0.537,
             "wind_waves": 0.63,
             "secondary_swell": 0.224,
-            "wind": 0.305
+            "wind": 0.308
           },
           "inputs": {
             "swell_m": 0.36,
@@ -410,7 +410,7 @@
             "swell_off_bow_deg": 80,
             "wind_wave_m": 0.9,
             "secondary_swell_m": 0.28,
-            "wind_kt": 15.2
+            "wind_kt": 15.4
           },
           "resonance_x": 1.0,
           "beam_x": 1.493
@@ -420,12 +420,12 @@
           "lat": 9.2437,
           "lon": 106.7628,
           "eta": "14:00",
-          "score": 1.75,
+          "score": 1.76,
           "contributions": {
             "swell": 0.569,
             "wind_waves": 0.686,
             "secondary_swell": 0.192,
-            "wind": 0.305
+            "wind": 0.316
           },
           "inputs": {
             "swell_m": 0.38,
@@ -433,7 +433,7 @@
             "swell_off_bow_deg": 86,
             "wind_wave_m": 0.98,
             "secondary_swell_m": 0.24,
-            "wind_kt": 15.2
+            "wind_kt": 15.8
           },
           "resonance_x": 1.0,
           "beam_x": 1.499
@@ -443,12 +443,12 @@
           "lat": 9.5168,
           "lon": 106.8433,
           "eta": "15:00",
-          "score": 1.57,
+          "score": 1.55,
           "contributions": {
             "swell": 0.417,
             "wind_waves": 0.7,
             "secondary_swell": 0.112,
-            "wind": 0.342
+            "wind": 0.317
           },
           "inputs": {
             "swell_m": 0.28,
@@ -456,7 +456,7 @@
             "swell_off_bow_deg": 78,
             "wind_wave_m": 1.0,
             "secondary_swell_m": 0.14,
-            "wind_kt": 17.1
+            "wind_kt": 15.9
           },
           "resonance_x": 1.0,
           "beam_x": 1.489
@@ -466,12 +466,12 @@
           "lat": 9.7898,
           "lon": 106.9239,
           "eta": "15:00",
-          "score": 1.44,
+          "score": 1.41,
           "contributions": {
             "swell": 0.328,
             "wind_waves": 0.658,
             "secondary_swell": 0.128,
-            "wind": 0.325
+            "wind": 0.3
           },
           "inputs": {
             "swell_m": 0.22,
@@ -479,7 +479,7 @@
             "swell_off_bow_deg": 78,
             "wind_wave_m": 0.94,
             "secondary_swell_m": 0.16,
-            "wind_kt": 16.3
+            "wind_kt": 15.0
           },
           "resonance_x": 1.0,
           "beam_x": 1.489
@@ -512,12 +512,12 @@
           "lat": 10.2917,
           "lon": 107.0417,
           "eta": "17:00",
-          "score": 1.12,
+          "score": 1.11,
           "contributions": {
             "swell": 0.3,
             "wind_waves": 0.462,
             "secondary_swell": 0.096,
-            "wind": 0.263
+            "wind": 0.256
           },
           "inputs": {
             "swell_m": 0.2,
@@ -525,7 +525,7 @@
             "swell_off_bow_deg": 88,
             "wind_wave_m": 0.66,
             "secondary_swell_m": 0.12,
-            "wind_kt": 13.2
+            "wind_kt": 12.8
           },
           "resonance_x": 1.0,
           "beam_x": 1.5
@@ -537,7 +537,7 @@
       "leg": "VT_TO_CD",
       "label": "Vung Tau → Con Dao",
       "depart": "2027-01-02T07:30:00+07:00",
-      "score": 2.19,
+      "score": 2.2,
       "rating": "RED",
       "previous_rating": "RED",
       "worst_waypoint": 3,
@@ -549,12 +549,12 @@
           "lat": 10.2917,
           "lon": 107.0417,
           "eta": "08:00",
-          "score": 1.28,
+          "score": 1.29,
           "contributions": {
             "swell": 0.916,
             "wind_waves": 0.154,
             "secondary_swell": 0.048,
-            "wind": 0.161
+            "wind": 0.167
           },
           "inputs": {
             "swell_m": 0.62,
@@ -562,7 +562,7 @@
             "swell_off_bow_deg": 73,
             "wind_wave_m": 0.22,
             "secondary_swell_m": 0.06,
-            "wind_kt": 8.0
+            "wind_kt": 8.4
           },
           "resonance_x": 1.0,
           "beam_x": 1.477
@@ -572,12 +572,12 @@
           "lat": 10.0629,
           "lon": 107.0044,
           "eta": "08:00",
-          "score": 2.17,
+          "score": 2.16,
           "contributions": {
             "swell": 1.146,
             "wind_waves": 0.574,
             "secondary_swell": 0.144,
-            "wind": 0.309
+            "wind": 0.298
           },
           "inputs": {
             "swell_m": 0.6,
@@ -585,7 +585,7 @@
             "swell_off_bow_deg": 70,
             "wind_wave_m": 0.82,
             "secondary_swell_m": 0.18,
-            "wind_kt": 15.4
+            "wind_kt": 14.9
           },
           "resonance_x": 1.3,
           "beam_x": 1.469
@@ -595,12 +595,12 @@
           "lat": 9.7898,
           "lon": 106.9239,
           "eta": "09:00",
-          "score": 2.03,
+          "score": 2.04,
           "contributions": {
             "swell": 0.618,
             "wind_waves": 0.896,
             "secondary_swell": 0.176,
-            "wind": 0.336
+            "wind": 0.353
           },
           "inputs": {
             "swell_m": 0.32,
@@ -608,7 +608,7 @@
             "swell_off_bow_deg": 77,
             "wind_wave_m": 1.28,
             "secondary_swell_m": 0.22,
-            "wind_kt": 16.8
+            "wind_kt": 17.7
           },
           "resonance_x": 1.3,
           "beam_x": 1.487
@@ -618,12 +618,12 @@
           "lat": 9.5168,
           "lon": 106.8433,
           "eta": "09:00",
-          "score": 2.19,
+          "score": 2.2,
           "contributions": {
             "swell": 0.585,
             "wind_waves": 1.064,
             "secondary_swell": 0.16,
-            "wind": 0.38
+            "wind": 0.394
           },
           "inputs": {
             "swell_m": 0.3,
@@ -631,7 +631,7 @@
             "swell_off_bow_deg": 89,
             "wind_wave_m": 1.52,
             "secondary_swell_m": 0.2,
-            "wind_kt": 19.0
+            "wind_kt": 19.7
           },
           "resonance_x": 1.3,
           "beam_x": 1.5
@@ -646,7 +646,7 @@
             "swell": 0.506,
             "wind_waves": 1.106,
             "secondary_swell": 0.16,
-            "wind": 0.391
+            "wind": 0.384
           },
           "inputs": {
             "swell_m": 0.26,
@@ -654,7 +654,7 @@
             "swell_off_bow_deg": 85,
             "wind_wave_m": 1.58,
             "secondary_swell_m": 0.2,
-            "wind_kt": 19.5
+            "wind_kt": 19.2
           },
           "resonance_x": 1.3,
           "beam_x": 1.498
@@ -664,12 +664,12 @@
           "lat": 8.9706,
           "lon": 106.6822,
           "eta": "10:00",
-          "score": 2.07,
+          "score": 2.08,
           "contributions": {
             "swell": 0.491,
             "wind_waves": 1.078,
             "secondary_swell": 0.112,
-            "wind": 0.387
+            "wind": 0.404
           },
           "inputs": {
             "swell_m": 0.26,
@@ -677,7 +677,7 @@
             "swell_off_bow_deg": 65,
             "wind_wave_m": 1.54,
             "secondary_swell_m": 0.14,
-            "wind_kt": 19.3
+            "wind_kt": 20.2
           },
           "resonance_x": 1.3,
           "beam_x": 1.452
@@ -692,7 +692,7 @@
             "swell": 0.266,
             "wind_waves": 0.84,
             "secondary_swell": 0.096,
-            "wind": 0.39
+            "wind": 0.388
           },
           "inputs": {
             "swell_m": 0.14,
@@ -700,7 +700,7 @@
             "swell_off_bow_deg": 67,
             "wind_wave_m": 1.2,
             "secondary_swell_m": 0.12,
-            "wind_kt": 19.5
+            "wind_kt": 19.4
           },
           "resonance_x": 1.3,
           "beam_x": 1.459
@@ -712,10 +712,10 @@
       "leg": "CD_TO_VT",
       "label": "Con Dao → Vung Tau",
       "depart": "2027-01-03T13:00:00+07:00",
-      "score": 2.59,
+      "score": 2.6,
       "rating": "RED",
       "previous_rating": "RED",
-      "worst_waypoint": 2,
+      "worst_waypoint": 1,
       "missing_points": 0,
       "in_closure_window": true,
       "points": [
@@ -724,12 +724,12 @@
           "lat": 8.7917,
           "lon": 106.625,
           "eta": "13:00",
-          "score": 2.13,
+          "score": 2.15,
           "contributions": {
             "swell": 0.529,
             "wind_waves": 1.064,
             "secondary_swell": 0.112,
-            "wind": 0.425
+            "wind": 0.448
           },
           "inputs": {
             "swell_m": 0.28,
@@ -737,7 +737,7 @@
             "swell_off_bow_deg": 65,
             "wind_wave_m": 1.52,
             "secondary_swell_m": 0.14,
-            "wind_kt": 21.3
+            "wind_kt": 22.4
           },
           "resonance_x": 1.3,
           "beam_x": 1.452
@@ -747,12 +747,12 @@
           "lat": 8.9706,
           "lon": 106.6822,
           "eta": "14:00",
-          "score": 2.57,
+          "score": 2.6,
           "contributions": {
             "swell": 0.649,
             "wind_waves": 1.344,
             "secondary_swell": 0.176,
-            "wind": 0.403
+            "wind": 0.429
           },
           "inputs": {
             "swell_m": 0.34,
@@ -760,7 +760,7 @@
             "swell_off_bow_deg": 70,
             "wind_wave_m": 1.92,
             "secondary_swell_m": 0.22,
-            "wind_kt": 20.1
+            "wind_kt": 21.4
           },
           "resonance_x": 1.3,
           "beam_x": 1.469
@@ -775,7 +775,7 @@
             "swell": 0.618,
             "wind_waves": 1.386,
             "secondary_swell": 0.16,
-            "wind": 0.427
+            "wind": 0.425
           },
           "inputs": {
             "swell_m": 0.32,
@@ -793,12 +793,12 @@
           "lat": 9.5168,
           "lon": 106.8433,
           "eta": "15:00",
-          "score": 2.39,
+          "score": 2.41,
           "contributions": {
             "swell": 0.518,
             "wind_waves": 1.274,
             "secondary_swell": 0.208,
-            "wind": 0.388
+            "wind": 0.409
           },
           "inputs": {
             "swell_m": 0.28,
@@ -806,7 +806,7 @@
             "swell_off_bow_deg": 58,
             "wind_wave_m": 1.82,
             "secondary_swell_m": 0.26,
-            "wind_kt": 19.4
+            "wind_kt": 20.5
           },
           "resonance_x": 1.3,
           "beam_x": 1.423
@@ -816,12 +816,12 @@
           "lat": 9.7898,
           "lon": 106.9239,
           "eta": "15:00",
-          "score": 2.2,
+          "score": 2.23,
           "contributions": {
             "swell": 0.568,
             "wind_waves": 1.106,
             "secondary_swell": 0.144,
-            "wind": 0.387
+            "wind": 0.409
           },
           "inputs": {
             "swell_m": 0.3,
@@ -829,7 +829,7 @@
             "swell_off_bow_deg": 66,
             "wind_wave_m": 1.58,
             "secondary_swell_m": 0.18,
-            "wind_kt": 19.3
+            "wind_kt": 20.5
           },
           "resonance_x": 1.3,
           "beam_x": 1.456
@@ -839,12 +839,12 @@
           "lat": 10.0629,
           "lon": 107.0044,
           "eta": "16:00",
-          "score": 1.93,
+          "score": 2.0,
           "contributions": {
             "swell": 0.497,
             "wind_waves": 0.952,
             "secondary_swell": 0.112,
-            "wind": 0.373
+            "wind": 0.44
           },
           "inputs": {
             "swell_m": 0.26,
@@ -852,7 +852,7 @@
             "swell_off_bow_deg": 70,
             "wind_wave_m": 1.36,
             "secondary_swell_m": 0.14,
-            "wind_kt": 18.6
+            "wind_kt": 22.0
           },
           "resonance_x": 1.3,
           "beam_x": 1.469
@@ -862,12 +862,12 @@
           "lat": 10.2917,
           "lon": 107.0417,
           "eta": "17:00",
-          "score": 1.74,
+          "score": 1.78,
           "contributions": {
             "swell": 0.69,
             "wind_waves": 0.658,
             "secondary_swell": 0.096,
-            "wind": 0.294
+            "wind": 0.333
           },
           "inputs": {
             "swell_m": 0.36,
@@ -875,10 +875,185 @@
             "swell_off_bow_deg": 72,
             "wind_wave_m": 0.94,
             "secondary_swell_m": 0.12,
-            "wind_kt": 14.7
+            "wind_kt": 16.6
           },
           "resonance_x": 1.3,
           "beam_x": 1.475
+        }
+      ]
+    },
+    {
+      "id": "VT_TO_CD_2027-01-05T07:30",
+      "leg": "VT_TO_CD",
+      "label": "Vung Tau → Con Dao",
+      "depart": "2027-01-05T07:30:00+07:00",
+      "score": 3.4,
+      "rating": "RED",
+      "previous_rating": null,
+      "worst_waypoint": 3,
+      "missing_points": 0,
+      "in_closure_window": true,
+      "points": [
+        {
+          "point": 0,
+          "lat": 10.2917,
+          "lon": 107.0417,
+          "eta": "08:00",
+          "score": 1.42,
+          "contributions": {
+            "swell": 0.944,
+            "wind_waves": 0.224,
+            "secondary_swell": 0.096,
+            "wind": 0.16
+          },
+          "inputs": {
+            "swell_m": 0.64,
+            "swell_period_s": 4.6,
+            "swell_off_bow_deg": 72,
+            "wind_wave_m": 0.32,
+            "secondary_swell_m": 0.12,
+            "wind_kt": 8.0
+          },
+          "resonance_x": 1.0,
+          "beam_x": 1.475
+        },
+        {
+          "point": 1,
+          "lat": 10.0629,
+          "lon": 107.0044,
+          "eta": "08:00",
+          "score": 2.55,
+          "contributions": {
+            "swell": 1.268,
+            "wind_waves": 0.574,
+            "secondary_swell": 0.432,
+            "wind": 0.279
+          },
+          "inputs": {
+            "swell_m": 0.66,
+            "swell_period_s": 5.5,
+            "swell_off_bow_deg": 73,
+            "wind_wave_m": 0.82,
+            "secondary_swell_m": 0.54,
+            "wind_kt": 13.9
+          },
+          "resonance_x": 1.3,
+          "beam_x": 1.477
+        },
+        {
+          "point": 2,
+          "lat": 9.7898,
+          "lon": 106.9239,
+          "eta": "09:00",
+          "score": 3.2,
+          "contributions": {
+            "swell": 1.711,
+            "wind_waves": 0.826,
+            "secondary_swell": 0.336,
+            "wind": 0.325
+          },
+          "inputs": {
+            "swell_m": 0.9,
+            "swell_period_s": 6.3,
+            "swell_off_bow_deg": 68,
+            "wind_wave_m": 1.18,
+            "secondary_swell_m": 0.42,
+            "wind_kt": 16.3
+          },
+          "resonance_x": 1.3,
+          "beam_x": 1.463
+        },
+        {
+          "point": 3,
+          "lat": 9.5168,
+          "lon": 106.8433,
+          "eta": "09:00",
+          "score": 3.4,
+          "contributions": {
+            "swell": 1.633,
+            "wind_waves": 1.12,
+            "secondary_swell": 0.272,
+            "wind": 0.378
+          },
+          "inputs": {
+            "swell_m": 0.88,
+            "swell_period_s": 7.55,
+            "swell_off_bow_deg": 59,
+            "wind_wave_m": 1.6,
+            "secondary_swell_m": 0.34,
+            "wind_kt": 18.9
+          },
+          "resonance_x": 1.3,
+          "beam_x": 1.427
+        },
+        {
+          "point": 4,
+          "lat": 9.2437,
+          "lon": 106.7628,
+          "eta": "10:00",
+          "score": 3.33,
+          "contributions": {
+            "swell": 1.313,
+            "wind_waves": 1.344,
+            "secondary_swell": 0.24,
+            "wind": 0.431
+          },
+          "inputs": {
+            "swell_m": 0.72,
+            "swell_period_s": 8.15,
+            "swell_off_bow_deg": 54,
+            "wind_wave_m": 1.92,
+            "secondary_swell_m": 0.3,
+            "wind_kt": 21.5
+          },
+          "resonance_x": 1.3,
+          "beam_x": 1.403
+        },
+        {
+          "point": 5,
+          "lat": 8.9706,
+          "lon": 106.6822,
+          "eta": "10:00",
+          "score": 2.75,
+          "contributions": {
+            "swell": 0.718,
+            "wind_waves": 1.386,
+            "secondary_swell": 0.208,
+            "wind": 0.435
+          },
+          "inputs": {
+            "swell_m": 0.52,
+            "swell_period_s": 8.8,
+            "swell_off_bow_deg": 50,
+            "wind_wave_m": 1.98,
+            "secondary_swell_m": 0.26,
+            "wind_kt": 21.8
+          },
+          "resonance_x": 1.0,
+          "beam_x": 1.382
+        },
+        {
+          "point": 6,
+          "lat": 8.7917,
+          "lon": 106.625,
+          "eta": "11:00",
+          "score": 2.35,
+          "contributions": {
+            "swell": 0.641,
+            "wind_waves": 1.092,
+            "secondary_swell": 0.176,
+            "wind": 0.44
+          },
+          "inputs": {
+            "swell_m": 0.46,
+            "swell_period_s": 8.7,
+            "swell_off_bow_deg": 52,
+            "wind_wave_m": 1.56,
+            "secondary_swell_m": 0.22,
+            "wind_kt": 22.0
+          },
+          "resonance_x": 1.0,
+          "beam_x": 1.393
         }
       ]
     }
